@@ -1,8 +1,6 @@
-Welcome to the dibbs-aws wiki!
-
 # Runbook (All pages are currently WIP)
 
-## Logs
+## Logging
 
 - [[Checking DIBBS App Logs]]
 
