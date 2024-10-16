@@ -1,6 +1,17 @@
-### Runbook: Checking Log Groups in AWS CloudWatch
+## Play: Checking DIBBS App Logs
+
+### Video Instructions
+
+#### AWS Dashboard
+
+![view-logs-ecs-cloudwatch](https://github.com/user-attachments/assets/52f74238-e720-4d15-9cc8-d1b5f16cf320)
+
+***
+
+### Written Instructions
 
 #### Prerequisites
+
 - AWS CLI installed and configured with appropriate permissions.
 - Access to the AWS Management Console.
 
