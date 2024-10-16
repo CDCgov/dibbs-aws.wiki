@@ -1,1 +1,1 @@
-WIP
+[[Checking DIBBS app logs]]
